@@ -95,6 +95,24 @@ Can only be run by the creator of the race, or server op.
 
 # Player commands
 
+## /hcp join
+Joins a course for casual play.
+
+**Usage:** `/hcp join [course]`
+
+
+## /hcp race join
+Joins an active race.
+
+**Usage:** `/hcp race join [race]`
+
+
+## /hcp leave
+Lets player leave the current course or race.
+
+**Usage:** `/hcp leave`
+
+
 ## /hcp info
 Returns information about a course.
 
@@ -113,24 +131,6 @@ Returns a list of all active races.
 
 **Usage:** `/hcp races`
 **Alias:** `/hcp race list`
-
-
-## /hcp join
-Joins a course for casual play.
-
-**Usage:** `/hcp join [course]`
-
-
-## /hcp race join
-Joins an active race.
-
-**Usage:** `/hcp race join [race]`
-
-
-## /hcp leave
-Lets player leave the current course or race.
-
-**Usage:** `/hcp leave`
 
 
 ## /hcp respawn
