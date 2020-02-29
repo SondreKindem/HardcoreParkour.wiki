@@ -24,5 +24,3 @@
   * [/hcp leave](https://github.com/SondreKindem/HardcoreParkour/wiki/Command-reference#-hcp-leave)
   * [/hcp respawn](https://github.com/SondreKindem/HardcoreParkour/wiki/Command-reference#-hcp-respawn)
 - [Misc commands](https://github.com/SondreKindem/HardcoreParkour/wiki/Command-reference#misc-commands)
-  * [/hcp goto](https://github.com/SondreKindem/HardcoreParkour/wiki/Command-reference#-hcp-goto-1)
-  * [/hcp gotocheckpoint](https://github.com/SondreKindem/HardcoreParkour/wiki/Command-reference#-hcp-gotocheckpoint-1)
