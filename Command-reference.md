@@ -43,23 +43,23 @@ If killheight is not set, the default value of 0 is used - so players will have 
 # Race commands
 
 ## /hcp race create
-Create a new race session. Must have a unique name. Multiple race sessions can therefore be active on one course.
+Create a new race session. Multiple race sessions can be active on one course, but there can only be one race session per user.
 
 **Usage:** `/hcp race create [course] <Optional: [time-limit]>`
 
 
 ## /hcp race start
-Start a race. Optionally include a countdown, which will also trigger an announcement of the race.
+Start a race. Only works if the player has a race session. Optionally include a countdown, which will also trigger an announcement of the race.
 Can only be run by the creator of the race, or server op.
 
-**Usage:** `/hcp race start [name] <Optional: [countdown]>`
+**Usage:** `/hcp race start <Optional: [countdown]>`
 
 
 ## /hcp race end
 End the race session. This will announce the standings, and the winner will be the player who either finished first or reached the furthest checkpoint.
 Can only be run by the creator of the race, or server op.
 
-**Usage:** `/hcp race end [name]`
+**Usage:** `/hcp race end`
 
 ***
 
