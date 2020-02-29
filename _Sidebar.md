@@ -1,3 +1,5 @@
+[**Home**](https://github.com/SondreKindem/HardcoreParkour/wiki/)
+
 **Commands**
 - [Course creation & management](#course-creation---management)
   * [/hcp create](https://github.com/SondreKindem/HardcoreParkour/wiki/Command-reference#-hcp-create)
