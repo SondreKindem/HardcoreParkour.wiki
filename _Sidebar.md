@@ -1,4 +1,4 @@
-### Commands
+**Commands**
 - [Course creation & management](#course-creation---management)
   * [/hcp create](https://github.com/SondreKindem/HardcoreParkour/wiki/Command-reference#-hcp-create)
   * [/hcp remove](https://github.com/SondreKindem/HardcoreParkour/wiki/Command-reference#-hcp-remove)
