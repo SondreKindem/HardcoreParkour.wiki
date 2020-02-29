@@ -40,6 +40,35 @@ If killheight is not set, the default value of 0 is used - so players will have 
 
 ***
 
+
+# Admin commands
+
+## /hcp goto
+Teleport to 
+
+**Usage:** `/hcp goto [course-name]`
+
+
+## /hcp gotocheckpoint
+Teleport to 
+
+**Usage:** `/hcp gotocheckpoint [course-name] [checkpoint-id]`
+
+
+## /hcp race forcestart
+Force start a race. Optionally include a countdown, which will also trigger an announcement of the race.
+
+**Usage:** `/hcp race forcestart [name] <Optional: [countdown]>`
+
+
+## /hcp race forceend
+Force end the race session. This will announce the standings, and the winner will be the player who either finished first or reached the furthest checkpoint.
+
+**Usage:** `/hcp race forceend [name]`
+
+***
+
+
 # Race commands
 
 ## /hcp race create
