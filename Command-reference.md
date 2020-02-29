@@ -144,15 +144,4 @@ Lets the player respawn at their checkpoint.
 
 # Misc commands
 
-## /hcp goto
-Teleport to the start of a course.
-
-**Usage:** `/hcp goto [name]`
-
-
-## /hcp gotocheckpoint
-Teleport to a checkpoint in a course.
-
-**Usage:** `/hcp goto [course-name] [checkpoint-index]`
-
 ***
