@@ -101,11 +101,11 @@ Returns information about a course.
 **Usage:** `/hcp info [name]`
 
 
-## /hcp courses
+## /hcp list
 Returns a list of all courses.
 
-**Usage:** `/hcp courses`
-**Alias:** `/hcp list`
+**Usage:** `/hcp list`
+**Alias:** `/hcp courses`
 
 
 ## /hcp races
