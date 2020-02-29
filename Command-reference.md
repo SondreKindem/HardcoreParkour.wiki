@@ -2,6 +2,7 @@
 ### A list of all commands and what they do
 
 * [Course creation & management](https://github.com/SondreKindem/HardcoreParkour/wiki/Command-reference#course-creation--management)
+* [Admin commands](https://github.com/SondreKindem/HardcoreParkour/wiki/Command-reference#admin-commands)
 * [Race commands](https://github.com/SondreKindem/HardcoreParkour/wiki/Command-reference#race-commands)
 * [Player commands](https://github.com/SondreKindem/HardcoreParkour/wiki/Command-referenceplayer-commands)
 * [Misc commands](https://github.com/SondreKindem/HardcoreParkour/wiki/Command-referencemisc-commands)
