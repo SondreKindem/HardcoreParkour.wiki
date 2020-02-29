@@ -45,7 +45,7 @@ If killheight is not set, the default value of 0 is used - so players will have 
 ## /hcp race create
 Create a new race session. Must have a unique name. Multiple race sessions can therefore be active on one course.
 
-**Usage:** `/hcp race create [name] [course] <Optional: [time-limit]>`
+**Usage:** `/hcp race create [course] <Optional: [time-limit]>`
 
 
 ## /hcp race start
