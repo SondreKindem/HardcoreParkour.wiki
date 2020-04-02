@@ -46,6 +46,7 @@
 <li><a href="https://github.com/SondreKindem/HardcoreParkour/wiki/Command-reference#config-commands">Config commands</a><ul>
 <li><a href="https://github.com/SondreKindem/HardcoreParkour/wiki/Command-reference#hcp-config-broadcastracefinish">/hcp config broadcastRaceFinish</a></li>
 <li><a href="https://github.com/SondreKindem/HardcoreParkour/wiki/Command-reference#hcp-config-spectateafterrace">/hcp config spectateAfterRace</a></li>
+<li><a href="https://github.com/SondreKindem/HardcoreParkour/wiki/Command-reference#hcp-config-playerghosts">/hcp config playerGhosts</a></li>
 </ul>
 </li>
 </ul>
