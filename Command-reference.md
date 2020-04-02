@@ -244,4 +244,11 @@ Will players who finish a race spectate the rest of the race?
 **Usage:** `/hcp config spectateAfterRace [true|false]`
 <br>**Perm:** `hcp.admin`
 
+
+## /hcp config playerGhosts
+Make players in courses transparent?
+
+**Usage:** `/hcp config playerGhosts [true|false]`
+<br>**Perm:** `hcp.admin`
+
 ***
